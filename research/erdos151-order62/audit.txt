@@ -1,0 +1,8 @@
+Lean 4.33.1
+formal-conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+
+'Erdos151.PrivatePaths.target_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked 580 cases with exact integers, including 134 with low core vertices.
+The assumed incidence bounds force 21–24 core vertices, no low vertex, and degree surplus 2.
+The ambient degree deficit is at most 2, 1, 1, or 0 at those four orders, respectively.
